@@ -20,12 +20,12 @@ UTC timestamp of the last update.
 Update interval time in seconds.
 
 
-> __major_headlines__ | *array*
+> __major_headlines__ | *array => HeadlineObject*
 
 Headlines that are found by the curator to be most popular/peculiar are included in this array.
 
 
-> __headlines__ | *array*
+> __headlines__ | *array => HeadlineObject* 
 
 All headlines that are found by the curator are included in this array.
 
