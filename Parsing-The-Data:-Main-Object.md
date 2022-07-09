@@ -9,3 +9,14 @@ __Main response object__
 ```
 
 > __timestamp__
+> *string*
+UTC timestamp of the last update.
+
+> __interval_time_seconds__
+> *integer* 
+Update interval time in seconds.
+
+> __major_headlines__
+> *array*
+Headlines that are found by the curator to be most popular/peculiar are included in this array.
+Note: Headlines that are included in the major_headlines array will also be included in the default headlines array.
