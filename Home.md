@@ -1,6 +1,6 @@
 
 - [__Smart Curator on RapidAPI__](https://rapidapi.com/asyncisneat/api/smart-curator/)
 
-- [How to parse the API](https://github.com/hostinfodev/smart-curator/wiki/Parsing-The-Data:-Main-Object)
+- [__How to parse the API__](https://github.com/hostinfodev/smart-curator/wiki/Parsing-The-Data:-Main-Object)
 
 
