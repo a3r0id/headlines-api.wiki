@@ -20,12 +20,12 @@ UTC timestamp of the last update.
 Update interval time in seconds.
 
 
-> __major_headlines__ | *array => HeadlineObject[]*
+> __major_headlines__ | *array => [HeadlineObject](https://github.com/hostinfodev/smart-curator/wiki/Parsing-The-Data:-Headline-Object)[]*
 
 Headlines that are found by the curator to be most popular/peculiar are included in this array.
 
 
-> __headlines__ | *array => HeadlineObject[]* 
+> __headlines__ | *array => [HeadlineObject](https://github.com/hostinfodev/smart-curator/wiki/Parsing-The-Data:-Headline-Object)[]* 
 
 All headlines that are found by the curator are included in this array.
 
