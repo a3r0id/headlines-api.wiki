@@ -1,4 +1,4 @@
-> __Main response object__
+__Main response object__
 ```json
 {
     "timestamp": "2022-07-07 09:51:49 UTC",
@@ -7,3 +7,5 @@
     "headlines": [...] 
 }
 ```
+
+> __timestamp__
