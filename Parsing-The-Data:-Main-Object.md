@@ -8,7 +8,7 @@
 }
 ```
 
-# __Data__
+# __Definition__
 
 > __timestamp__ | *string*
 
