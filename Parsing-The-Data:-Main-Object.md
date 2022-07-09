@@ -1,5 +1,3 @@
-## Parsing The Data: Main Object
-
 > __Main response object__
 ```json
 {
