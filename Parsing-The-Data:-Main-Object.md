@@ -8,6 +8,8 @@ __Main response object__
 }
 ```
 
+__Data__
+
 > __timestamp__ | *string*
 
 UTC timestamp of the last update.
