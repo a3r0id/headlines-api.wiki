@@ -3,7 +3,11 @@
 -----
 > __dataNode__ | *integer*
 
-Integer noting the source from which the curator found this headline. This might become useful in the future.
+Integer noting the source from which the curator found this headline.
+- `social_media_1 = 0`
+- `twitter        = 1`
+- `outsource_1    = 2`
+- `yahoo          = 3`
 
 -----
 > __hash__ | *string*
