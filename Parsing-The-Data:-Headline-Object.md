@@ -4,9 +4,9 @@
 > __dataNode__ | *integer*
 
 Integer noting the data source from which the curator found this headline.
-- `social_media_1 = 0`
+- `social_media   = 0`
 - `twitter        = 1`
-- `outsource_1    = 2`
+- `outsource      = 2`
 - `yahoo          = 3`
 
 -----
