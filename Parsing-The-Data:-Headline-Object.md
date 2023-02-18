@@ -4,10 +4,10 @@
 > __dataNode__ | *integer*
 
 Integer noting the data source from which the curator found this headline.
-- `social_media   = 0`
-- `twitter        = 1`
-- `outsource      = 2`
-- `yahoo          = 3`
+- `Various Social Media = 0`
+- `Twitter API          = 1`
+- `*Outsourced          = 2`
+- `Yahoo News           = 3`
 
 -----
 > __hash__ | *string*
