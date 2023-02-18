@@ -1,4 +1,5 @@
-Headlines API by [A3r0id](https://github.com/a3r0id)
+# __Headlines API by [A3r0id](https://github.com/a3r0id)__
+
 ![](https://camo.githubusercontent.com/60d03e865313060801c7ee927541187b2b595d74b5760133ba30908797d2e857/68747470733a2f2f692e6962622e636f2f797132513756642f657a6769662d362d3436623464336466626633632e676966)
 
 
