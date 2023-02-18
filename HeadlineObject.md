@@ -12,5 +12,5 @@
 | **mediaUrls** | *string[]* | Array listing media URL's that pertain to the headline. |
 | **content** | *string* or *null* | Long-form version of `text`. Depending on the source, this may be `null`. |
 | **kwargs** | *object* | Currently serves as a metadata object for certain sources. Example - Twitter: ```json "kwargs": { "tweet_volume": 91528, "query": "%23itshappening" } ``` |
-| **sentiment** | *SentimentObject* | A Sentiment Analysis ([SentimentObject](https://github.com/a3r0id/headlines-api/wiki/SentimentObject)) of the text/content/external sources of the headline. |
+| **sentiment** | *([SentimentObject](https://github.com/a3r0id/headlines-api/wiki/SentimentObject))* | A Sentiment Analysis ([SentimentObject](https://github.com/a3r0id/headlines-api/wiki/SentimentObject)) of the text/content/external sources of the headline. |
 ____________________________________________________
