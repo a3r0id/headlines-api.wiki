@@ -5,7 +5,7 @@
 | sentence | string | The sentence to be analyzed |
 | overall_sentiment | string | The overall sentiment of the sentence |
 | overall_sentiment_score | float | The overall sentiment score of the sentence |
-| scores | array | The sentiment [ScoresObject](#ScoresObject) for the sentence |
+| scores | [ScoresObject](#ScoresObject) | The sentiment [ScoresObject](#ScoresObject) for the sentence |
 -----
 
 
