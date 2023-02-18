@@ -5,6 +5,7 @@
 # Actions
 
 > `?action=current` | Gets current headlines.
+
 > `?action=history` | Queries past headlines.
 
 
