@@ -3,7 +3,7 @@
 
 | Field | Type | Description |
 |-------|------|-------------|
-| **dataNode** | integer | Integer noting the data source from which the curator found this headline. - `Various Social Media = 0` - `Twitter API = 1` - `*Outsourced = 2` - `Yahoo News = 3` |
+| **dataNode** | integer | *This field is deprecated* |
 | **hash** | string | A unique hash generated for the headline. This may be used for querying past headlines. |
 | **text** | string | The centerpiece of the headline, or essentially, THE headline. Note: All sources have *some* `text`, not all sources provide `content`. |
 | **link** | string or null | A link to the headline/trend. Not provided by all sources and can be `null`. |
