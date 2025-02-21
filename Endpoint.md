@@ -25,4 +25,4 @@ Queries past headlines.
 | __search__ | The field to search. Possible Values: "date", "content", "headline", "source", "hash". |
 | __value__ | The value to search for. |
 
-> Example: `https://headlines.gromspace.com/api/v1/?action=history&search=headline&value=some Value`
+> Example: `https://headlines.gromspace.com/api/v1/?action=history&search=headline&value=some%20value`
