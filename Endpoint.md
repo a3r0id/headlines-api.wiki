@@ -1,6 +1,6 @@
 # __Endpoint__
 
-> `https://headlines.recon.us.com/api/v1/`
+> `https://headlines.gromspace.com/api/v1/`
 
 
 # __Parameters__
@@ -12,7 +12,9 @@ Gets current headlines.
 | --- | --- |
 | __current__ | Returns current headlines from within the last 20 minutes. |
 
-> Example: `https://headlines.recon.us.com/api/v1/?action=current`
+> Example: `https://headlines.gromspace.com/api/v1/?action=current`
+
+> Latest headlines can also be found at `https://headlines.gromspace.com/headlines.json`
 
 ## __history__
 Queries past headlines.
@@ -23,4 +25,4 @@ Queries past headlines.
 | __search__ | The field to search. Possible Values: "date", "content", "headline", "source", "hash". |
 | __value__ | The value to search for. |
 
-> Example: `https://headlines.recon.us.com/api/v1/?action=history&search=headline&value=biden`
+> Example: `https://headlines.gromspace.com/api/v1/?action=history&search=headline&value=some Value`
